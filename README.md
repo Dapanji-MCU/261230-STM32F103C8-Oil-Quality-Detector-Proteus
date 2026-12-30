@@ -90,4 +90,4 @@
 - `2 Code/stm32/Start/` 保留了全部 8 个 `startup_stm32f10x_*.s`，当前工程仅引用 `startup_stm32f10x_md.s`。
 - 许可：源码采用 MIT，文档与仿真工程禁止转售，详见 `LICENSE.md`。
 
-仓库：[GitHub](https://github.com/<用户名>/<仓库名>) ｜ [Gitee](https://gitee.com/<用户名>/<仓库名>)
+仓库：[GitHub](https://github.com/Dapanji-MCU/261230-STM32F103C8-Oil-Quality-Detector-Proteus) ｜ [Gitee](https://gitee.com/dapanji-mcu/261230-stm32-f103-c8-oil-quality-detector-proteus)
